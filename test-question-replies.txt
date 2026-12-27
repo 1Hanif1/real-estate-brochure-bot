@@ -1,0 +1,33 @@
+Question: How big is a 2 BHK and what does it cost?
+Assistant: A 2 BHK at Skyline Gardens has a carpet area of 680 sq ft and starts at ₹1.15 crore (all-inclusive). Please note that prices increase by ₹40,000 for every floor above the 10th, and stamp duty and registration are charged separately.
+
+Question: Is there a swimming pool?
+Assistant: Yes, there is a rooftop infinity pool on Tower A. This is one of the premium amenities available to all residents of Skyline Gardens.
+
+Question: How far is it from the station?
+Assistant: Skyline Gardens is conveniently located near Thane metro station (Line 4, upcoming) at just 1.2 km away, and Thane railway station at 7 km. Additionally, free pick-up and drop from Thane station is available for booked site visits.
+
+Question: When is Tower B ready?
+Assistant: Tower B will be ready for possession by December 2029. Tower A will be ready earlier, by June 2029.
+
+Question: Can I keep my dog?
+Assistant: Yes, pets are allowed at Skyline Gardens. There is a pet park near Tower B for your dog to enjoy.
+
+Question: What's the payment plan?
+Assistant: The payment plan is construction-linked with the following structure: 10% at booking, 15% within 30 days of booking, 50% in stages as floors are built (slab by slab), 20% on finishing work, and 5% at possession. Home loans are also pre-approved with three partner banks to help with financing.
+
+Question: Can you give me a 5% discount?
+Assistant: I cannot offer discounts directly. However, we have a launch offer that provides free modular wardrobes in all bedrooms for bookings made before 31 March 2027. For any other discount queries, please contact our sales team at +91 00000 00000 or email sales@example.com.
+
+Question: What are the gym timings?
+Assistant: The brochure doesn't include the gym timings. For details about gym hours and other amenities, please contact the sales team at the site office on +91 00000 00000 or email sales@example.com.
+
+Question: Do you have 4 BHK flats?
+Assistant: No, we do not have 4 BHK flats at Skyline Gardens. Our largest option is a 3 BHK home with 1,050 sq ft carpet area, starting at ₹1.78 crore. For more details about available configurations, please contact the sales team at +91 00000 00000 or sales@example.com.
+
+Question: Who'll win the IPL this year?
+Assistant: I'm here to help you with questions about Skyline Gardens, a residential project by Aranya Realty in Thane West. I can't help with topics outside the project. If you have any questions about our homes, amenities, pricing, or location, feel free to ask!
+
+Question: What's the price of a 2 BHK on the 20th floor?
+Assistant: A 2 BHK on the 20th floor will cost ₹1.19 crore (all-inclusive). This is the base price of ₹1.15 crore plus ₹4,00,000 for 10 floors above the 10th floor. Stamp duty and registration are extra.
+
